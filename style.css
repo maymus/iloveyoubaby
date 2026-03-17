@@ -1,0 +1,28 @@
+body{
+margin:0;
+background:black;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+#heart{
+position:relative;
+width:600px;
+height:600px;
+}
+
+.love{
+position:absolute;
+color:#ff8fb3;
+font-size:20px;
+white-space:nowrap;
+text-shadow:
+0 0 5px #fff,
+0 0 10px #ff8fb3,
+0 0 20px #ff8fb3,
+0 0 40px #ff8fb3;
+}
